@@ -66,13 +66,3 @@ space-invaders/
     └── ui/                  # interface
         ├── hud.lua, starfield.lua, text.lua
 ```
-
-## Dicas para modificar
-
-- **Resolução virtual / área segura / tamanho das fontes**: `src/constants.lua`.
-- **Dificuldade**: edite `src/constants.lua` (vidas, velocidade, chance de mira...).
-- **Sprites**: edite os bitmaps em `src/data/sprites.lua`.
-- **Sons**: ajuste as "receitas" em `src/core/audio.lua`.
-- **Teclas**: `src/core/controls.lua`.
-- **Novo estado/tela**: crie um módulo em `src/states/` com
-  `enter/update/draw/keypressed` e registre-o em `main.lua`.
